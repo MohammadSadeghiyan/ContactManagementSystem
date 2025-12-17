@@ -1,0 +1,285 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\ContactManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|D:\\c#\\ContactManagementSystem\\contactmanagementsystem.app\\addoreditcontact\\addoreditcontacts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|solutionrelative:contactmanagementsystem.app\\addoreditcontact\\addoreditcontacts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|D:\\c#\\ContactManagementSystem\\contactmanagementsystem.app\\addoreditcontact\\addoreditcontacts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|solutionrelative:contactmanagementsystem.app\\addoreditcontact\\addoreditcontacts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|D:\\c#\\ContactManagementSystem\\contactmanagementsystem.app\\listofeditablecontacts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|solutionrelative:contactmanagementsystem.app\\listofeditablecontacts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E845B053-0F54-4FA2-A8BD-21E3B38CC188}|ContactManagementSystem.Business\\ContactManagementSystem.Business.csproj|d:\\c#\\contactmanagementsystem\\contactmanagementsystem.business\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E845B053-0F54-4FA2-A8BD-21E3B38CC188}|ContactManagementSystem.Business\\ContactManagementSystem.Business.csproj|solutionrelative:contactmanagementsystem.business\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|d:\\c#\\contactmanagementsystem\\contactmanagementsystem.app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|solutionrelative:contactmanagementsystem.app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|D:\\c#\\ContactManagementSystem\\contactmanagementsystem.app\\listofeditablecontacts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|solutionrelative:contactmanagementsystem.app\\listofeditablecontacts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|D:\\c#\\ContactManagementSystem\\contactmanagementsystem.app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|solutionrelative:contactmanagementsystem.app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{149A0518-F867-4CCC-9358-1172EA246CBD}|ContactManagementSystem.Utility\\ContactManagementSystem.Utility.csproj|d:\\c#\\contactmanagementsystem\\contactmanagementsystem.utility\\convertor\\dateconvertor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149A0518-F867-4CCC-9358-1172EA246CBD}|ContactManagementSystem.Utility\\ContactManagementSystem.Utility.csproj|solutionrelative:contactmanagementsystem.utility\\convertor\\dateconvertor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{149A0518-F867-4CCC-9358-1172EA246CBD}|ContactManagementSystem.Utility\\ContactManagementSystem.Utility.csproj|d:\\c#\\contactmanagementsystem\\contactmanagementsystem.utility\\rtlmessagebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149A0518-F867-4CCC-9358-1172EA246CBD}|ContactManagementSystem.Utility\\ContactManagementSystem.Utility.csproj|solutionrelative:contactmanagementsystem.utility\\rtlmessagebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6E6014C-DE99-473C-A7A6-E0B1CDF2EA2E}|ContactManagementSystem.DataLayer\\ContactManagementSystem.DataLayer.csproj|D:\\c#\\ContactManagementSystem\\contactmanagementsystem.datalayer\\services\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6E6014C-DE99-473C-A7A6-E0B1CDF2EA2E}|ContactManagementSystem.DataLayer\\ContactManagementSystem.DataLayer.csproj|solutionrelative:contactmanagementsystem.datalayer\\services\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6E6014C-DE99-473C-A7A6-E0B1CDF2EA2E}|ContactManagementSystem.DataLayer\\ContactManagementSystem.DataLayer.csproj|D:\\c#\\ContactManagementSystem\\contactmanagementsystem.datalayer\\repositories\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6E6014C-DE99-473C-A7A6-E0B1CDF2EA2E}|ContactManagementSystem.DataLayer\\ContactManagementSystem.DataLayer.csproj|solutionrelative:contactmanagementsystem.datalayer\\repositories\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|D:\\c#\\ContactManagementSystem\\contactmanagementsystem.app\\listofeditablecontacts.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|solutionrelative:contactmanagementsystem.app\\listofeditablecontacts.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|D:\\c#\\ContactManagementSystem\\contactmanagementsystem.app\\listofeditablecontacts.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|solutionrelative:contactmanagementsystem.app\\listofeditablecontacts.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|D:\\c#\\ContactManagementSystem\\contactmanagementsystem.app\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{290BA5E4-FAEA-436B-8203-4A2DA92BD91C}|ContactManagementSystem.App\\ContactManagementSystem.App.csproj|solutionrelative:contactmanagementsystem.app\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6E6014C-DE99-473C-A7A6-E0B1CDF2EA2E}|ContactManagementSystem.DataLayer\\ContactManagementSystem.DataLayer.csproj|D:\\c#\\ContactManagementSystem\\contactmanagementsystem.datalayer\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D6E6014C-DE99-473C-A7A6-E0B1CDF2EA2E}|ContactManagementSystem.DataLayer\\ContactManagementSystem.DataLayer.csproj|solutionrelative:contactmanagementsystem.datalayer\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6E6014C-DE99-473C-A7A6-E0B1CDF2EA2E}|ContactManagementSystem.DataLayer\\ContactManagementSystem.DataLayer.csproj|D:\\c#\\ContactManagementSystem\\contactmanagementsystem.datalayer\\contanctmodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{D6E6014C-DE99-473C-A7A6-E0B1CDF2EA2E}|ContactManagementSystem.DataLayer\\ContactManagementSystem.DataLayer.csproj|solutionrelative:contactmanagementsystem.datalayer\\contanctmodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\Form1.cs",
+              "RelativeDocumentMoniker": "ContactManagementSystem.App\\Form1.cs",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\Form1.cs [Design]",
+              "RelativeToolTip": "ContactManagementSystem.App\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:38:41.461Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddOrEditContacts.cs",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\AddOrEditContact\\AddOrEditContacts.cs",
+              "RelativeDocumentMoniker": "ContactManagementSystem.App\\AddOrEditContact\\AddOrEditContacts.cs",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\AddOrEditContact\\AddOrEditContacts.cs",
+              "RelativeToolTip": "ContactManagementSystem.App\\AddOrEditContact\\AddOrEditContacts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:13:20.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ListOfEditableContacts.cs",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\ListOfEditableContacts.cs",
+              "RelativeDocumentMoniker": "ContactManagementSystem.App\\ListOfEditableContacts.cs",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\ListOfEditableContacts.cs",
+              "RelativeToolTip": "ContactManagementSystem.App\\ListOfEditableContacts.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T17:19:45.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddOrEditContacts.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\AddOrEditContact\\AddOrEditContacts.cs",
+              "RelativeDocumentMoniker": "ContactManagementSystem.App\\AddOrEditContact\\AddOrEditContacts.cs",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\AddOrEditContact\\AddOrEditContacts.cs [Design]",
+              "RelativeToolTip": "ContactManagementSystem.App\\AddOrEditContact\\AddOrEditContacts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:13:20.112Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContactService.cs",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.Business\\ContactService.cs",
+              "RelativeDocumentMoniker": "ContactManagementSystem.Business\\ContactService.cs",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.Business\\ContactService.cs",
+              "RelativeToolTip": "ContactManagementSystem.Business\\ContactService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T19:37:55.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ListOfEditableContacts.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\ListOfEditableContacts.cs",
+              "RelativeDocumentMoniker": "ContactManagementSystem.App\\ListOfEditableContacts.cs",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\ListOfEditableContacts.cs [Design]",
+              "RelativeToolTip": "ContactManagementSystem.App\\ListOfEditableContacts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:41:08.422Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\Form1.cs",
+              "RelativeDocumentMoniker": "ContactManagementSystem.App\\Form1.cs",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\Form1.cs",
+              "RelativeToolTip": "ContactManagementSystem.App\\Form1.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAmwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:50:39.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "dateConvertor.cs",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.Utility\\convertor\\dateConvertor.cs",
+              "RelativeDocumentMoniker": "ContactManagementSystem.Utility\\convertor\\dateConvertor.cs",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.Utility\\convertor\\dateConvertor.cs",
+              "RelativeToolTip": "ContactManagementSystem.Utility\\convertor\\dateConvertor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T19:33:25.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RtlMessageBox.cs",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.Utility\\RtlMessageBox.cs",
+              "RelativeDocumentMoniker": "ContactManagementSystem.Utility\\RtlMessageBox.cs",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.Utility\\RtlMessageBox.cs",
+              "RelativeToolTip": "ContactManagementSystem.Utility\\RtlMessageBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T19:35:57.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ContactRepository.cs",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.DataLayer\\Services\\ContactRepository.cs",
+              "RelativeDocumentMoniker": "ContactManagementSystem.DataLayer\\Services\\ContactRepository.cs",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.DataLayer\\Services\\ContactRepository.cs",
+              "RelativeToolTip": "ContactManagementSystem.DataLayer\\Services\\ContactRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:27:51.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IContactRepository.cs",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.DataLayer\\Repositories\\IContactRepository.cs",
+              "RelativeDocumentMoniker": "ContactManagementSystem.DataLayer\\Repositories\\IContactRepository.cs",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.DataLayer\\Repositories\\IContactRepository.cs",
+              "RelativeToolTip": "ContactManagementSystem.DataLayer\\Repositories\\IContactRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIA7wBIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T17:48:27.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ListOfEditableContacts.resx",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\ListOfEditableContacts.resx",
+              "RelativeDocumentMoniker": "ContactManagementSystem.App\\ListOfEditableContacts.resx",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\ListOfEditableContacts.resx",
+              "RelativeToolTip": "ContactManagementSystem.App\\ListOfEditableContacts.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-17T18:14:22.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ListOfEditableContacts.Designer.cs",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\ListOfEditableContacts.Designer.cs",
+              "RelativeDocumentMoniker": "ContactManagementSystem.App\\ListOfEditableContacts.Designer.cs",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\ListOfEditableContacts.Designer.cs",
+              "RelativeToolTip": "ContactManagementSystem.App\\ListOfEditableContacts.Designer.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAIwLgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T18:14:25.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ContanctModel.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.DataLayer\\ContanctModel.edmx",
+              "RelativeDocumentMoniker": "ContactManagementSystem.DataLayer\\ContanctModel.edmx",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.DataLayer\\ContanctModel.edmx [Diagram1]",
+              "RelativeToolTip": "ContactManagementSystem.DataLayer\\ContanctModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-12-17T15:46:54.077Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\App.config",
+              "RelativeDocumentMoniker": "ContactManagementSystem.App\\App.config",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.App\\App.config",
+              "RelativeToolTip": "ContactManagementSystem.App\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-17T15:47:33.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.Config",
+              "DocumentMoniker": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.DataLayer\\App.Config",
+              "RelativeDocumentMoniker": "ContactManagementSystem.DataLayer\\App.Config",
+              "ToolTip": "D:\\c#\\ContactManagementSystem\\ContactManagementSystem.DataLayer\\App.Config",
+              "RelativeToolTip": "ContactManagementSystem.DataLayer\\App.Config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-17T15:52:47.294Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

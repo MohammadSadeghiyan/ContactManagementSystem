@@ -1,0 +1,6 @@
+D:\c#\ContactManagementSystem\ContactManagementSystem.Utility\bin\Debug\ContactManagementSystem.Utility.dll
+D:\c#\ContactManagementSystem\ContactManagementSystem.Utility\bin\Debug\ContactManagementSystem.Utility.pdb
+D:\c#\ContactManagementSystem\ContactManagementSystem.Utility\obj\Debug\ContactManagementSystem.Utility.csproj.AssemblyReference.cache
+D:\c#\ContactManagementSystem\ContactManagementSystem.Utility\obj\Debug\ContactManagementSystem.Utility.csproj.CoreCompileInputs.cache
+D:\c#\ContactManagementSystem\ContactManagementSystem.Utility\obj\Debug\ContactManagementSystem.Utility.dll
+D:\c#\ContactManagementSystem\ContactManagementSystem.Utility\obj\Debug\ContactManagementSystem.Utility.pdb

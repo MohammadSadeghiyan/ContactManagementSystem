@@ -1,0 +1,12 @@
+D:\c#\ContactManagementSystem\ContactManagementSystem.DataLayer\bin\Debug\ContactManagementSystem.DataLayer.dll.config
+D:\c#\ContactManagementSystem\ContactManagementSystem.DataLayer\bin\Debug\ContactManagementSystem.DataLayer.dll
+D:\c#\ContactManagementSystem\ContactManagementSystem.DataLayer\bin\Debug\ContactManagementSystem.DataLayer.pdb
+D:\c#\ContactManagementSystem\ContactManagementSystem.DataLayer\bin\Debug\EntityFramework.dll
+D:\c#\ContactManagementSystem\ContactManagementSystem.DataLayer\bin\Debug\EntityFramework.SqlServer.dll
+D:\c#\ContactManagementSystem\ContactManagementSystem.DataLayer\bin\Debug\EntityFramework.xml
+D:\c#\ContactManagementSystem\ContactManagementSystem.DataLayer\bin\Debug\EntityFramework.SqlServer.xml
+D:\c#\ContactManagementSystem\ContactManagementSystem.DataLayer\obj\Debug\ContactManagementSystem.DataLayer.csproj.AssemblyReference.cache
+D:\c#\ContactManagementSystem\ContactManagementSystem.DataLayer\obj\Debug\ContactManagementSystem.DataLayer.csproj.CoreCompileInputs.cache
+D:\c#\ContactManagementSystem\ContactManagementSystem.DataLayer\obj\Debug\ContactM.E29A0B19.Up2Date
+D:\c#\ContactManagementSystem\ContactManagementSystem.DataLayer\obj\Debug\ContactManagementSystem.DataLayer.dll
+D:\c#\ContactManagementSystem\ContactManagementSystem.DataLayer\obj\Debug\ContactManagementSystem.DataLayer.pdb
