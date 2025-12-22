@@ -36,8 +36,8 @@ namespace ContactManagementSystem.App.AddOrEditContact
                 btnSave.Text = "ویرایش";
                 var contact = db.ContactRepository.GetContactByID(contactId);
                 txtName.Text = contact.Name;
-                txtEmail.Text = contact.Phone_Number;
-                txtMobile.Text = contact.Email;
+                txtEmail.Text = contact.Email;
+                txtMobile.Text = contact.Phone_Number;
                 txtFamily.Text = contact.Family;
 
 
